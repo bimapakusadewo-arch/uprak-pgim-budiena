@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>News.com</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background-color: slategray;
+      color: RED;
+      padding:20px;
+      display: flex;
+      align-items: center;
+    }
+
+    header img {
+      height: 50px;
+      margin-right: 20px;
+    }
+
+    nav {
+      background-color: black;
+      padding: 5px;
+      text-align: left;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: white;
+    }
+
+    nav input {
+      padding: 5px;
+    }
+
+   .sidebar {
+        position: fixed;
+        top: 0;
+        right: 0;
+        height: 900px;
+        width: 250px;
+        z-index: 1;
+        background: slategray;
+        overflow-x: hidden;
+        padding-top: 10px;
+        transition: 0.6s ease;
+        box-shadow: 0 0 10px rgba(0,0,0,0,5);
+    }
+    
+    .sidebar ul li {
+      list-style: none;
+      margin: 5px 0;
+    }
+    
+    .sidebar ul li:hover{
+      background: dimgray;
+      transition: 0.6px;
+    }
+    
+    .sidebar ul li a {
+      position: relative;
+      display: flex;
+      white-space: nowrap;
+      text-decoration: none;
+      color: Black;
+    }
+    
+    .sidebar ul li .logo {
+      margin-bottom: 80px;
+    }
+    
+    .sidebar ul li .logo .text{
+      font-size: 18px;
+      font-weight: 600px;
+    }
+    
+    .sidebar ul li a .icon {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      min-width: 75px;
+      height: 60px;
+      font-size: 22px;
+    }
+    
+    .sidebar ul li a .text {
+      position: relative;
+      display: flex;
+      align-items: center;
+      height: 60px;
+      font-size: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      font-weight: 500;
+    }
+    
+    .main {
+      flex: 1;
+      display: flex;
+      padding: 20px;
+    }
+
+    .konten {
+      flex: 2;
+      padding-right: 250px;
+      color: white;
+    }
+
+    .konten img {
+      float: left;
+      margin-right: 10px;
+      width: 400px;
+      height: auto;
+    }
+    
+    .konten a{
+      color: white;
+      text-decoration: none;
+    }
+
+    footer {
+      background-color: slategray;
+      color: black;
+      text-align: center;
+      padding: 20px;
+    }
+    body {
+      background-color: dimgray;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="Logoontk.png" alt="Logo" />
+    <h1>NEWS.com</h1>
+  </header>
+
+  <nav>
+    <a href="trending.html">TRENDING</a>
+    <a href="olahraga.html">OLAHRAGA</a>
+    <a href="politik.html">POLITIK</a>
+    <a href="world.html">DUNIA</a>
+    <input type="text" placeholder="Search..." />
+  </nav>
+
+  <div class="main">
+    <div class="konten">
+      <p>
+        <h1>
+          <a href="Index.html">Home</a>
+          <span>></span>
+          <a href="trending.html">Trending</a>
+        </h1>
+        <hr>
+          <h3>
+Geram dengan Pendukung Persikas, Dedi Mulyadi: Subang Tidak Butuh Persikas, Butuhnya Sekolah dan Jalan
+          </p>
+          </h3>
+          <p>
+            <small>
+            NEWS.COM   29 may 2024
+            </small>
+          </p>
+        <img src="beritatrending1.jpg" alt="Sampah pasar induk">
+        <p>
+          <small>
+            Sumber : Kompas.com
+          </small>
+        </p>
+        <p>
+          Kegiatan acara Nganjang Ka Rakyat yang berlangsung di Desa Sukamandijaya kecamatan Ciasem, Kabupaten Subang, Rabu (28/5/2025) malam berlangsung ricuh. Hal tersebut disebabkan adanya sekelompok suporter sepakbola Persikas Subang yang membentangkang Spanduk penolakan Persikas Subang dijual. Sontak saja hal tersebut membuat KDM berdiri dari duduknya dan marah besar sambil menunjuk-nunjuk sejumlah pendukung Persikas. “Hei, ini forum saya, bukan forum Persikas. Ini forum saya dengan rakyat bukan dengan Persikas. Anak muda gak punya otak kamu!” teriak KDM di hadapan ribuan warga dan pejabat yang hadir, termasuk Sekda Jabar, Bupati Subang, dan Wakilnya. 
+        “Saya tidak terima anda, saya cari kamu,” Momen kemarahan KDM tersebut bertepatan dengan sesi acara di atas panggung suasana sedih. Suasana sempat hening saat KDM berhenti bicara. Gubernur Jawa Barat itu juga meminta, anak muda yang membentangkan spanduk tersebut untuk dicari dan spanduk nya tersebut untuk segera diambil. Dalam kemarahannya itu juga, Dedi Mulyadi menyatakan Persikas pindah kemanapun tidak mempengaruhi orang miskin untuk makan.
+ “Orang Subang bukan butuh Persikas untuk hari ini. Orang Subang butuh jalan yang baik, butuh sekolah yang baik," kata Dedi. Dalam persepakbolaan untuk menjadi Liga 1 dan Liga 2, lanjut Dedi, memerlukan biaya besar. "Tidak bisa Pemda Subang untuk mengurus main bola, duitnya gak cukup,” kata dia. Diduga pembentangan spanduk selamatkan Persikas di acara Gubernur Jawa Barat ini sudah direncanakan sebelumnya.  Mereka itu mengatasnamakan Persikas Fans Menyapa KDM dan meminta KDM untuk menyelamatkan Persikas agar tidak dijual. Sementara itu, meskipun pemberitaan terkait klub sepakbola Persikas ini terus menuai komentar. Namun, hingga saat ini manajemen Persikas Subang masih bungkam.
+        </p>
+      <p>
+        Baca berita tanpa iklan. Gabung Kompas.com+ “Orang Subang bukan butuh Persikas untuk hari ini. Orang Subang butuh jalan yang baik, butuh sekolah yang baik," kata Dedi. Dalam persepakbolaan untuk menjadi Liga 1 dan Liga 2, lanjut Dedi, memerlukan biaya besar. "Tidak bisa Pemda Subang untuk mengurus main bola, duitnya gak cukup,” kata dia. Diduga pembentangan spanduk selamatkan Persikas di acara Gubernur Jawa Barat ini sudah direncanakan sebelumnya. Baca juga: Canda Dedi Mulyadi di Depan Jaksa Agung: Bupati Bekasi Raja Bongkar Mereka itu mengatasnamakan Persikas Fans Menyapa KDM dan meminta KDM untuk menyelamatkan Persikas agar tidak dijual. Sementara itu, meskipun pemberitaan terkait klub sepakbola Persikas ini terus menuai komentar. Namun, hingga saat ini manajemen Persikas Subang masih bungkam.
+      </p>
+    </div>
+    <div class="sidebar">
+      <p>
+        <ul>
+         <li>
+           <a href="#" class="logo">
+             <span class="icon"><img src="Buttonicon.png"></span>
+             <span class="text">Sidebar</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="Index.html">
+             <span class="icon"><img src="Homeicon.png"></span>
+             <span class="text">Home</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="Trending.html">
+             <span class="icon"><img src="Trendingicon.png"></span>
+             <span class="text">Trending</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="olahraga.html">
+             <span class="icon"><img src="Sporticon.png"></span>
+             <span class="text">Olahraga</span>
+           </a>
+          </li>
+          <hr>
+           <li>
+           <a href="politik.html">
+             <span class="icon"><img src="Politikicon.png"></span>
+             <span class="text">politik</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="world.html">
+             <span class="icon"><img src="Worldicon.png"></span>
+             <span class="text">Dunia</span>
+           </a>
+         </li>
+         <hr>
+        </ul>
+      </p>
+    </div>
+  </div>
+
+  <footer>
+    <p>©2025 PT NewsHot.com Cyber Media</p>
+    <p>01—05—2025</p>
+    <b>
+      <marquee>
+        Selamat hari raya idul adha
+      </marquee>
+    </b.l>
+  </footer>
+
+</body>
+</html>

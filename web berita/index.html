@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>News.com</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background-color: slategray;
+      color: RED;
+      padding:20px;
+      display: flex;
+      align-items: center;
+    }
+
+    header img {
+      height: 50px;
+      margin-right: 20px;
+    }
+
+    nav {
+      background-color: black;
+      padding: 20px;
+      text-align: left;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: white;
+    }
+
+    nav input {
+      padding: 5px;
+    }
+
+    .sidebar {
+        position: fixed;
+        top: 0;
+        right: 0;
+        height: 900px;
+        width: 250px;
+        z-index: 1;
+        background: slategray;
+        overflow-x: hidden;
+        padding-top: 10px;
+        transition: 0.6s ease;
+        box-shadow: 0 0 10px rgba(0,0,0,0,5);
+    }
+    
+    .sidebar ul li {
+      list-style: none;
+      margin: 5px 0;
+    }
+    
+    .sidebar ul li :hover{
+      background: dimgray;
+      transition: 0.6px ease;
+    }
+    
+    .sidebar ul li a {
+      position: relative;
+      display: flex;
+      white-space: nowrap;
+      text-decoration: none;
+      color: black;
+    }
+    
+    .sidebar ul li .logo {
+      margin-bottom: 80px;
+    }
+    
+    .sidebar ul li ol .logo .text{
+      font-size: 18px;
+      font-weight: 600px;
+    }
+    
+    .sidebar ul li a .icon {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      min-width: 100px;
+      height: 60px;
+      font-size: 22px;
+    }
+    
+    .sidebar ul li a .text {
+      position: relative;
+      display: flex;
+      align-items: center;
+      height: 60px;
+      font-size: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      font-weight: 500;
+    }
+    
+    .sidebar input {
+      color: black;
+    }
+   
+    .main {
+      flex: 1;
+      display: flex;
+      padding: 20px;
+    }
+
+    .konten {
+      flex: 2;
+      padding-right: 250px;
+      color: white;
+    }
+    
+    .konten a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .konten img {
+      float: left;
+      margin-right: 10px;
+      width: 125px;
+      height: auto;
+    }
+
+    footer {
+      background-color: slategray;
+      color: black;
+      text-align: center;
+      padding: 20px;
+    }
+    
+    body{
+      background-color: dimgray;
+    }
+  </style>
+</head>
+<body>
+   
+  <header>
+    <img src="Logoontk.png" alt="Logo" />
+    <h1>NEWS.com</h1>
+  </header>
+
+  <nav>
+    <a href="trending.html">TRENDING</a>
+    <a href="olahraga.html">OLAHRAGA</a>
+    <a href="politik.html">POLITIK</a>
+    <a href="world.html">DUNIA</a>
+    <input type="text" placeholder="cari.."/>
+  </nav>
+  <div class="main">
+    <div class="konten">
+      <p>
+        <h1>
+          Home
+        </h1>
+        <hr>
+        <img src="beritatrending1.jpg" alt="Sampah pasar induk">
+        <b>
+          <a href="Berita_trending_kdm.html">Bikin Dedi Mulyadi Kaget, Ini Penyebab Pasar Induk Caringin Bandung Menjadi Lautan sampah</a>
+          </p>
+        </b>
+        <p>
+          Gubernur Jawa Barat, Dedi Mulyadi, melakukan inspeksi mendadak pada Rabu (30/4/2025). 
+         <br> 
+          Dedi Mulyadi menginstruksikan pengelola Pasar Induk Caringin untuk mengelola serta mengolah sampah secara mandiri.
+        <br>  
+          Tumpukan sampah buah dan sayur yang membusuk di pasar tersebut, yang tercampur dengan sampah anorganik, mencapai ribuan ton...
+        </p>
+        <p>
+          <hr>
+        </p>
+      <p>
+        <img src="Beritatrending2.jpeg" alt="kdm">
+        <b>
+          <a href="Berita_trending_kdm2.html">Geram dengan Pendukung Persikas, Dedi Mulyadi: Subang Tidak Butuh Persikas, Butuhnya Sekolah dan Jalan</a>
+        </b>
+        </p>
+        <p>Kegiatan acara Nganjang Ka Rakyat yang berlangsung di Desa Sukamandijaya kecamatan Ciasem, Kabupaten Subang, Rabu (28/5/2025) malam berlangsung ricuh.
+      <br>  
+        Hal tersebut disebabkan adanya sekelompok suporter sepakbola Persikas Subang yang membentangkang Spanduk penolakan Persikas Subang dijual.
+      <br> 
+        Sontak saja hal tersebut membuat KDM berdiri dari duduknya dan marah besar sambil menunjuk-nunjuk sejumlah pendukung Persikas.....
+      </p>
+      <hr>
+      <p>
+        <img src="Beritatrending3.jpeg" alt="poto KPAI">
+      </p>
+      <p>
+        <b>
+           <a href="berita_trending_kpai.html">KPAI Puji Cara Eri Cahyadi Tangani Anak Nakal
+          </a>
+        </b>
+      </p>
+      <p>
+        Pemerintah Kota (Pemkot) Surabaya membawa anak yang tertangkap akibat kenakalan ke sejumlah asrama. Lalu, mereka mendapatkan pendidikan akademik dan karakter.
+    <br>
+        Komisi Perlindungan Anak Indonesia (KPAI) mengapresiasi program pembinaan bagi anak nakal dalam Rumah Ilmu Arek Suroboyo (RIAS).
+    <br>
+        Inovasi ini menggantikan konsep barak militer dengan asrama....
+      </p>
+      <hr>
+      <p>
+        <img src="beritadunia3.jpg">
+      </p>
+      <p>
+        <b>
+          <a href="beritadunia3.html">Macron Ancam Sanksi Israel: Semua Bantuan Internasional ke Gaza Diblokir!</a>
+        </b>
+      </p>
+      <p>
+        Presiden Prancis Emmanuel Macron menegaskan Uni Eropa bisa menjatuhkan sanksi kepada Israel jika negara itu tak mengizinkan masuk bantuan kemanusiaan ke Gaza.
+
+Menjawab pertanyaan wartawan soal sanksi terhadap Israel, saat konferensi pers bersama Perdana Menteri Singapura Lawrence Wong, Jumat (30/5/2025), Macron menegaskan semua bergantung pada pilihan pemerintah Israel dalam beberapa hari mendatang.
+<br>
+"Sangat jelas, kita tidak bisa membiarkan situasi ini berlanjut," kata Macron, seraya menambahkan blokade terhadap pengiriman bantuan kemanusiaan membuat kondisi di Gaza tak tertahankan.
+      </p>
+      <hr>
+            <p>
+        <img src="beritaolahraga3.jpeg">
+      </p>
+      <p>
+        <b>
+          <a href="berita_olahraga_3.html">             Timnas U23 Indonesia Tantang Korea Selatan Lagi, Pengamat Sebut Bisa Lolos Asal Raih 7 Poin</a>
+        </b>
+      </p>
+      <p>
+        Kementerian Pemuda dan Olahraga Republik Indonesia (Kemenpora RI) menyambut penyelenggaraan Kejuaraan Bulu Tangkis Bupati Sumedang Open 2025 yang digelar di GOR Tadjimalela, Sumedang, pada Senin (5/5/2025). Kepala Bagian Protokol dan Tata Usaha Pimpinan Kemenpora, Indra Jayaatmaja, yang hadir mewakili Kemenpora dalam acara pembukaan menyampaikan apresiasi atas inisiatif Pemerintah Kabupaten Sumedang dalam mendukung pembinaan olahraga melalui ajang kompetitif tersebut.
+      </p>
+    </div>
+    <div class="sidebar">
+        <ul>
+         <li>
+           <a href="#" class="logo">
+             <span class="icon"><img src="Buttonicon.png"></span>
+             <span class="text">Sidebar</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="Index.html">
+             <span class="icon"><img src="Homeicon.png"></span>
+             <span class="text">Home</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="Trending.html">
+             <span class="icon"><img src="Trendingicon.png"></span>
+             <span class="text">Trending</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="olahraga.html">
+             <span class="icon"><img src="Sporticon.png"></span>
+             <span class="text">Olahraga</span>
+           </a>
+          </li>
+          <hr>
+           <li>
+           <a href="politik.html">
+             <span class="icon"><img src="Politikicon.png"></span>
+             <span class="text">politik</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="world.html">
+             <span class="icon"><img src="Worldicon.png"></span>
+             <span class="text">Dunia</span>
+           </a>
+         </li>
+         <hr>
+        </ul>
+    </div>
+  </div>
+
+  <footer>
+    <p>©2025 PT NewsHot.com Cyber Media</p>
+    <p>01—05—2025</p>
+    <b>
+      <marquee>
+        Selamat hari raya idul adha
+      </marquee>
+    </b>
+  </footer>
+
+</body>
+</html>

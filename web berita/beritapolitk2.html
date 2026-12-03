@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>News.com</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background-color: slategray;
+      color: RED;
+      padding:20px;
+      display: flex;
+      align-items: center;
+    }
+
+    header img {
+      height: 50px;
+      margin-right: 20px;
+    }
+
+    nav {
+      background-color: black;
+      padding: 20px;
+      text-align: left;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: white;
+    }
+
+    nav input {
+      padding: 5px;
+    }
+
+    .sidebar {
+        position: fixed;
+        top: 0;
+        right: 0;
+        height: 900px;
+        width: 250px;
+        z-index: 1;
+        background: slategray;
+        overflow-x: hidden;
+        padding-top: 10px;
+        transition: 0.6s ease;
+        box-shadow: 0 0 10px rgba(0,0,0,0,5);
+    }
+    
+    .sidebar ul li {
+      list-style: none;
+      margin: 5px 0;
+    }
+    
+    .sidebar ul li :hover{
+      background: dimgray;
+      transition: 0.6px ease;
+    }
+    
+    .sidebar ul li a {
+      position: relative;
+      display: flex;
+      white-space: nowrap;
+      text-decoration: none;
+      color: black;
+    }
+    
+    .sidebar ul li .logo {
+      margin-bottom: 80px;
+    }
+    
+    .sidebar ul li .logo .text{
+      font-size: 18px;
+      font-weight: 600px;
+    }
+    
+    .sidebar ul li a .icon {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      min-width: 100px;
+      height: 60px;
+      font-size: 22px;
+    }
+    
+    .sidebar ul li a .text {
+      position: relative;
+      display: flex;
+      align-items: center;
+      height: 60px;
+      font-size: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      font-weight: 500;
+    }
+    
+    .sidebar input {
+      color: black;
+    }
+   
+    .main {
+      flex: 1;
+      display: flex;
+      padding: 20px;
+    }
+
+    .konten {
+      flex: 2;
+      padding-right: 250px;
+      color: white;
+    }
+    
+    .konten a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .konten img {
+      float: left;
+      margin-right: 10px;
+      width: 400px;
+      height: auto;
+    }
+
+    footer {
+      background-color: slategray;
+      color: black;
+      text-align: center;
+      padding: 20px;
+    }
+    
+    body{
+      background-color: dimgray;
+    }
+  </style>
+</head>
+<body>
+   
+  <header>
+    <img src="Logoontk.png" alt="Logo" />
+    <h1>NEWS.com</h1>
+  </header>
+
+  <nav>
+    <a href="trending.html">TRENDING</a>
+    <a href="olahraga.html">OLAHRAGA</a>
+    <a href="politik.html">POLITIK</a>
+    <a href="world.html">DUNIA</a>
+    <input type="text" placeholder="cari.."/>
+  </nav>
+  <div class="main">
+    <div class="konten">
+      <p>
+        <h1>
+          Politik
+        </h1>
+        <hr>
+        <img src="beritapoliti2.jpg" alt="">
+        <b>
+          <a href="Berita_politik_1.html">Sarmuji Golkar Sebut Generasi Muda Anggap Politik Penuh Akal Busuk
+          </a>
+          </p>
+        </b>
+        <p>
+Sekretaris Jenderal (Sekjen) Partai Golkar Muhammad Sarmuji mengatakan partainya terus berupaya memperkenalkan politik ke anak muda. Hal itu agar anak muda tidak hanya melihat politik sebagai suatu hal yang penuh akal busuk saja.
+Hal itu dikatakan Sarmuji dalam peluncuran media center Angkatan Muda Pembaharuan Indonesia (AMPI), di Menteng, Jakarta, Rabu (28/5/2025). Sarmuji menyebut anak muda bisa didekati dalam politik dengan cara yang lebih halus.
+
+"Tidak mungkin mengajak anak muda ke dalam dunia politik yang mereka gambarkan tadi, penuh intrik, penuh akal busuk, dan sebagainya. Anak muda hanya mau mendekati politik itu dengan cara-cara yang lebih soft, karena itu perlu dikembangkan program-program yang berkaitan dengan keinginan dan kebutuhan anak muda," kata Sarmuji.
+
+Dengan diluncurkannya media center AMPI ini, diharapkan akan dimunculkan intelektual organik di dunia digital. Yaitu intelektual yang dapat turun langsung dan menyelesaikan masalah yang ada di masyarakat.
+
+"Kita berharap karena AMPI ini ormas anak-anak muda juga, media digital yang nanti lahir dari media center AMPI ini bisa menjadi intelektual organik di dunia digital yang bisa mencerahkan masyarakat," ucapnya.
+        </p>
+        <p>
+         Salah satunya yang perlu dicerahkan, kata dia, adalah anak muda yang apatis pada dunia politik. Anak muda perlu disadarkan bahwa dengan politik urusan masyarakat dapat dikelola.
+
+"Kalau selama ini anak-anak muda itu apatis dengan dunia politik, melihat politik itu sesuatu yang penuh intrik, dunia gelaplah kira-kira itu," ucapnya.
+
+Sementara itu, Ketua Umum DPP AMPI, Jerry Sambuaga, mengatakan telah menyiapkan sejumlah strategi untuk bisa masuk ke kalangan muda. Seperti akan diadakan lomba yang menarik anak muda sebagai peserta.
+
+"Program-program yang konkret seperti selain juga masuk kampus, masuk SMA, tapi juga tadi lomba-lomba bikin cerpen, lomba-lomba bikin vlog dan juga misalnya contoh, misalnya wawancara masuk PNS misalnya atau wawancara masuk kerja," ungkapnya. 
+        </p>
+    </div>
+    <div class="sidebar">
+        <ul>
+         <li>
+           <a href="#" class="logo">
+             <span class="icon"><img src="Buttonicon.png"></span>
+             <span class="text">Sidebar</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="Index.html">
+             <span class="icon"><img src="Homeicon.png"></span>
+             <span class="text">Home</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="Trending.html">
+             <span class="icon"><img src="Trendingicon.png"></span>
+             <span class="text">Trending</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="olahraga.html">
+             <span class="icon"><img src="Sporticon.png"></span>
+             <span class="text">Olahraga</span>
+           </a>
+          </li>
+          <hr>
+           <li>
+           <a href="politik.html">
+             <span class="icon"><img src="Politikicon.png"></span>
+             <span class="text">politik</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="world.html">
+             <span class="icon"><img src="Worldicon.png"></span>
+             <span class="text">Dunia</span>
+           </a>
+         </li>
+         <hr>
+        </ul>
+    </div>
+  </div>
+
+  <footer>
+    <p>©2025 PT NewsHot.com Cyber Media</p>
+    <p>01—05—2025</p>
+    <b>
+      <marquee>
+        Selamat hari raya idul adha
+      </marquee>
+    </b>
+  </footer>
+
+</body>
+</html>

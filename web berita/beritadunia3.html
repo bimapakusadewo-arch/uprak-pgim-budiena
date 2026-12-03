@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>News.com</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background-color: slategray;
+      color: RED;
+      padding:20px;
+      display: flex;
+      align-items: center;
+    }
+
+    header img {
+      height: 50px;
+      margin-right: 20px;
+    }
+
+    nav {
+      background-color: black;
+      padding: 5px;
+      text-align: left;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: white;
+    }
+
+    nav input {
+      padding: 5px;
+    }
+
+   .sidebar {
+        position: fixed;
+        top: 0;
+        right: 0;
+        height: 900px;
+        width: 250px;
+        z-index: 1;
+        background: slategray;
+        overflow-x: hidden;
+        padding-top: 10px;
+        transition: 0.6s ease;
+        box-shadow: 0 0 10px rgba(0,0,0,0,5);
+    }
+    
+    .sidebar ul li {
+      list-style: none;
+      margin: 5px 0;
+    }
+    
+    .sidebar ul li:hover{
+      background: dimgray;
+      transition: 0.6px;
+    }
+    
+    .sidebar ul li a {
+      position: relative;
+      display: flex;
+      white-space: nowrap;
+      text-decoration: none;
+      color: Black;
+    }
+    
+    .sidebar ul li .logo {
+      margin-bottom: 80px;
+    }
+    
+    .sidebar ul li .logo .text{
+      font-size: 18px;
+      font-weight: 600px;
+    }
+    
+    .sidebar ul li a .icon {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      min-width: 75px;
+      height: 60px;
+      font-size: 22px;
+    }
+    
+    .sidebar ul li a .text {
+      position: relative;
+      display: flex;
+      align-items: center;
+      height: 60px;
+      font-size: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      font-weight: 500;
+    }
+    
+    .main {
+      flex: 1;
+      display: flex;
+      padding: 20px;
+    }
+
+    .konten {
+      flex: 2;
+      padding-right: 250px;
+      color: white;
+    }
+
+    .konten img {
+      float: left;
+      margin-right: 10px;
+      width: 400px;
+      height: auto;
+    }
+    
+    .konten a{
+      color: white;
+      text-decoration: none;
+    }
+
+    footer {
+      background-color: slategray;
+      color: black;
+      text-align: center;
+      padding: 20px;
+    }
+    body {
+      background-color: dimgray;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="Logoontk.png" alt="Logo" />
+    <h1>NEWS.com</h1>
+  </header>
+
+  <nav>
+    <a href="trending.html">TRENDING</a>
+    <a href="olahraga.html">OLAHRAGA</a>
+    <a href="politik.html">POLITIK</a>
+    <a href="world.html">DUNIA</a>
+    <input type="text" placeholder="Search..." />
+  </nav>
+
+  <div class="main">
+    <div class="konten">
+      <p>
+        <h1>
+          <a href="Index.html">Home</a>
+          <span>></span>
+          <a href="world.html">Dunia</a>
+        </h1>
+        <hr>
+          <h3>
+        Macron Ancam Sanksi Israel: Semua Bantuan Internasional ke Gaza Diblokir!
+          </p>
+          </h3>
+          <p>
+            <small>
+            NEWS.COM   29 may 2024
+            </small>
+          </p>
+        <img src="beritadunia3.jpg" alt="">
+        <p>
+          <small>
+            Sumber : Kompas.com
+          </small>
+        </p>
+        <p>
+Presiden Prancis Emmanuel Macron menegaskan Uni Eropa bisa menjatuhkan sanksi kepada Israel jika negara itu tak mengizinkan masuk bantuan kemanusiaan ke Gaza.
+
+Menjawab pertanyaan wartawan soal sanksi terhadap Israel, saat konferensi pers bersama Perdana Menteri Singapura Lawrence Wong, Jumat (30/5/2025), Macron menegaskan semua bergantung pada pilihan pemerintah Israel dalam beberapa hari mendatang.
+
+"Sangat jelas, kita tidak bisa membiarkan situasi ini berlanjut," kata Macron, seraya menambahkan blokade terhadap pengiriman bantuan kemanusiaan membuat kondisi di Gaza tak tertahankan.
+
+“Semua bantuan kemanusiaan dari seluruh dunia diblokir oleh tentara Israel. Ini tidak bisa diterima," ujarnya, menegaskan.
+
+Menurut Macron, jika Israel tak merespons situasi kemanusiaan di Gaza dalam waktu beberapa jam dan hari, semua negara harus menegaskan sikap bersama terhadap Israel.
+        </p>
+      <p>
+Uni Eropa, lanjut Macron, mungkin harus menerapkan sanksi. Namun dia berharap Israel akan mengubah pendirian untuk mengizinkan masuknya bantuan.
+
+Selain itu Prancis bersama Arab Saudi akan membawa isu konflik Israel-Palestina dalam konferensi internasional pada Juni mendatang. Konferensi itu akan mencari solusi untuk mengakhiri konflik Israel-Palestina yang sudah berlangsung puluhan tahun.
+
+“Prancis akan berkontribusi untuk menyelenggarakan konferensi ini di New York pada Juni dan saya melakukan diskusi sangat penting dengan Perdana Menteri (Wong) mengenai kerja sama kita dalam konteks konferensi,” ujarnya.
+      </p>
+    </div>
+    <div class="sidebar">
+      <p>
+        <ul>
+         <li>
+           <a href="#" class="logo">
+             <span class="icon"><img src="Buttonicon.png"></span>
+             <span class="text">Sidebar</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="Index.html">
+             <span class="icon"><img src="Homeicon.png"></span>
+             <span class="text">Home</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="Trending.html">
+             <span class="icon"><img src="Trendingicon.png"></span>
+             <span class="text">Trending</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="olahraga.html">
+             <span class="icon"><img src="Sporticon.png"></span>
+             <span class="text">Olahraga</span>
+           </a>
+          </li>
+          <hr>
+           <li>
+           <a href="politik.html">
+             <span class="icon"><img src="Politikicon.png"></span>
+             <span class="text">politik</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="world.html">
+             <span class="icon"><img src="Worldicon.png"></span>
+             <span class="text">Dunia</span>
+           </a>
+         </li>
+         <hr>
+        </ul>
+      </p>
+    </div>
+  </div>
+
+  <footer>
+    <p>©2025 PT NewsHot.com Cyber Media</p>
+    <p>01—05—2025</p>
+    <b>
+      <marquee>
+        Selamat hari raya idul adha
+      </marquee>
+    </b.l>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,17 @@
+.flex {
+   justify-items: center;
+}
+
+body {
+    background-image: url(poto.png);
+}
+
+.judul {
+    text-align: center;
+    margin: 40px;
+    font-style: initial;
+}
+
+a {
+    text-decoration: none;
+}

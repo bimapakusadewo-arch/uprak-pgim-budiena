@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>News.com</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background-color: slategray;
+      color: RED;
+      padding:20px;
+      display: flex;
+      align-items: center;
+    }
+
+    header img {
+      height: 50px;
+      margin-right: 20px;
+    }
+
+    nav {
+      background-color: black;
+      padding: 5px;
+      text-align: left;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: white;
+    }
+
+    nav input {
+      padding: 5px;
+    }
+
+    .sidebar {
+        position: fixed;
+        top: 0;
+        right: 0;
+        height: 900px;
+        width: 250px;
+        z-index: 1;
+        background: slategray;
+        overflow-x: hidden;
+        padding-top: 10px;
+        transition: 0.6s ease;
+        box-shadow: 0 0 10px rgba(0,0,0,0,5);
+    }
+    
+    .sidebar ul li {
+      list-style: none;
+      margin: 5px 0;
+    }
+    
+    .sidebar ul li:hover{
+      background: dimgray;
+      transition: 0.6px;
+    }
+    
+    .sidebar ul li a {
+      position: relative;
+      display: flex;
+      white-space: nowrap;
+      text-decoration: none;
+      color: Black;
+    }
+    
+    .sidebar ul li .logo {
+      margin-bottom: 80px;
+    }
+    
+    .sidebar ul li .logo .text{
+      font-size: 18px;
+      font-weight: 600px;
+    }
+    
+    .sidebar ul li a .icon {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      min-width: 75px;
+      height: 60px;
+      font-size: 22px;
+    }
+    
+    .sidebar ul li a .text {
+      position: relative;
+      display: flex;
+      align-items: center;
+      height: 60px;
+      font-size: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      font-weight: 500;
+    }
+    
+    .main {
+      flex: 1;
+      display: flex;
+      padding: 20px;
+    }
+
+    .konten {
+      flex: 2;
+      padding-right: 250px;
+      color: white;
+    }
+
+    .konten img {
+      float: left;
+      margin-right: 10px;
+      width: 400px;
+      height: auto;
+    }
+    
+    .konten a {
+      color: white;
+      text-decoration: none;
+    }
+
+    footer {
+      background-color: slategray;
+      color: black;
+      text-align: center;
+      padding: 20px;
+    }
+    body {
+      background-color: dimgray;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="Logoontk.png" alt="Logo" />
+    <h1>NEWS.com</h1>
+  </header>
+
+  <nav>
+    <a href="trending.html">TRENDING</a>
+    <a href="olahraga.html">OLAHRAGA</a>
+    <a href="politik.html">POLITIK</a>
+    <a href="world.html">DUNIA</a>
+    <input type="text" placeholder="Search..." />
+  </nav>
+
+  <div class="main">
+    <div class="konten">
+      <p>
+        <h1>
+          Olahraga
+        </h1>
+        <hr>
+          <h3>
+             Timnas U23 Indonesia Tantang Korea Selatan Lagi, Pengamat Sebut Bisa Lolos Asal Raih 7 Poin
+          </p>
+          </h3>
+          <p>
+            <small>
+            NEWS.COM   29 may 2024
+            </small>
+          </p>
+        <img src="berita olahraga 1.jpg" alt="kdm">
+        <p>
+          <small>
+            Sumber : Kompas.com
+          </small>
+        </p>
+        <p>
+          Hasil drawing Kualifikasi Piala Asia U23 2026 menghadirkan tantangan besar bagi Timnas U23 Indonesia yang digelar AFC di Kuala Lumpur, Kamis (29/5/2025) sore waktu setempat. Timnas U23 Indonesia tergabung dalam Grup J bersama Korea Selatan, Laos, dan Makau yang akan berlangsung pada 1-9 September 2025.Sebagai tuan rumah, Indonesia mendapat keuntungan dari dukungan suporter.
+        </p>
+      <p>
+       Tapi, tantangan sebenarnya datang dari kekuatan Korea Selatan, salah satu raksasa Asia yang menjadi juara edisi 2020 dan finalis pada 2016. Jelang Timnas Indonesia Vs China, Beckham Ungkap Pesan Patrick Kluivert  Menanggapi hasil drawing ini, pengamat sepak bola nasional Gita Suwondo menyampaikan pendapatnya secara lugas dan penuh semangat. "Komentar pertama jelas, wih kita ketemu Korea Selatan lagi tapi tanpa Shin Tae-yong sekarang. Dulu kita ngalahin mereka, sekarang bagaimana ya? Kalau dua lainnya sih rasa-rasanya bisa diatasi," ujarnya kepada Kompas.com. Sebab, Indonesia memang mempunyai kenangan manis atas Korea Selatan. Saat Piala Asia U23 2024 lalu yang sukses menyingkirkan Taeguk Warriors muda di babak perempat final. Namun kini situasinya berbeda sehingga pentingnya raihan poin secara strategis. "Kita ada di pot 2 dan kita masuk unggulan kedua, rasa-rasanya ini 11 grup yang akan diambil 4 runner-up plus tuan rumah Arab Saudi yang akan menjadi 16 finalis. Ya kalau melihat ini kita harus bisa mendapatkan 7 poin," kata Gita Suwondo itu
+        </p>
+        <p>
+        Sebab dari tiga laga yang akan dijalani, Timnas U23 Indonesia dijadwalkan menghadapi Laos pada 3 September, Makau pada 6 September, dan laga terakhir kontra Korea Selatan pada 9 September. Sehingga, target minimal 7 poin pun jadi hitungan realistis bagi Indonesia untuk bisa melangkah ke babak selanjutnya di Arab Saudi. Kualifikasi Piala Asia U23 2026 ini juga akan menjadi uji kekuatan awal bagi pelatih Gerald Vanenburg, yang kini memegang kendali Timnas U23 Indonesia. Dengan jadwal padat dan sistem round-robin, laga terakhir melawan Korea Selatan bisa menjadi penentu hidup-mati. "Artinya draw lawan Korea Selatan itu masih menyakinkan, kemudian dua menang lawan lainnya. Tapi seru dan kita lihat saja SEA Games seperti apa, kan main lebih. Ini jadi cikal bakal untuk SEA Games jadinya tim Vanenburg ini," tutur jurnalis olahraga senior itu. "Kalau melihat grup-nya, ya target lolos rasa-rasanya akan bisa kita laksanakan. Masa sih dengan 7 poin tidak menjadi salah satu runner-up terbaik," sambungnya. Untuk itu menekankan bahwa laga kontra Korea Selatan akan menjadi kunci, dan strategi terbaik adalah memaksimalkan hasil dari dua pertandingan awal. "At least lawan Korea Selatan itu kuncinya. Di tangan STY itu bisa menahan imbangi 90 menit dan 120 menit dan ini pertandingan grup tidak dihitung penalti. Jadi terbaiknya kita tahan imbang mereka dan menang dengan perbedaan gol yang tinggi lawan Laos ataupun Makau," pungkas Gita Suwondo. 
+      </p>
+    </div>
+    <div class="sidebar">
+      <p>
+        <ul>
+         <li>
+           <a href="#" class="logo">
+             <span class="icon"><img src="Buttonicon.png"></span>
+             <span class="text">Sidebar</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="Index.html">
+             <span class="icon"><img src="Homeicon.png"></span>
+             <span class="text">Home</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="Trending.html">
+             <span class="icon"><img src="Trendingicon.png"></span>
+             <span class="text">Trending</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="olahraga.html">
+             <span class="icon"><img src="Sporticon.png"></span>
+             <span class="text">Olahraga</span>
+           </a>
+          </li>
+          <hr>
+           <li>
+           <a href="politik.html">
+             <span class="icon"><img src="Politikicon.png"></span>
+             <span class="text">politik</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="world.html">
+             <span class="icon"><img src="Worldicon.png"></span>
+             <span class="text">Dunia</span>
+           </a>
+         </li>
+         <hr>
+        </ul>
+      </p>
+    </div>
+  </div>
+
+  <footer>
+    <p>©2025 PT NewsHot.com Cyber Media</p>
+    <p>01—05—2025</p>
+    <b>
+      <marquee>
+        Selamat hari raya idul adha
+      </marquee>
+    </b>
+  </footer>
+
+</body>
+</html>

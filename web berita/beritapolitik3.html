@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>News.com</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background-color: slategray;
+      color: RED;
+      padding:20px;
+      display: flex;
+      align-items: center;
+    }
+
+    header img {
+      height: 50px;
+      margin-right: 20px;
+    }
+
+    nav {
+      background-color: black;
+      padding: 5px;
+      text-align: center;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: white;
+    }
+
+    nav input {
+      padding: 5px;
+    }
+
+   .sidebar {
+        position: fixed;
+        top: 0;
+        right: 0;
+        height: 900px;
+        width: 250px;
+        z-index: 1;
+        background: slategray;
+        overflow-x: hidden;
+        padding-top: 10px;
+        transition: 0.6s ease;
+        box-shadow: 0 0 10px rgba(0,0,0,0,5);
+    }
+    
+    .sidebar ul li {
+      list-style: none;
+      margin: 5px 0;
+    }
+    
+    .sidebar ul li:hover{
+      background: dimgray;
+      transition: 0.6px;
+    }
+    
+    .sidebar ul li a {
+      position: relative;
+      display: flex;
+      white-space: nowrap;
+      text-decoration: none;
+      color: Black;
+    }
+    
+    .sidebar ul li .logo {
+      margin-bottom: 80px;
+    }
+    
+    .sidebar ul li .logo .text{
+      font-size: 18px;
+      font-weight: 600px;
+    }
+    
+    .sidebar ul li a .icon {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      min-width: 75px;
+      height: 60px;
+      font-size: 22px;
+    }
+    
+    .sidebar ul li a .text {
+      position: relative;
+      display: flex;
+      align-items: center;
+      height: 60px;
+      font-size: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      font-weight: 500;
+    }
+    
+    .main {
+      flex: 1;
+      display: flex;
+      padding: 20px;
+    }
+
+    .konten {
+      flex: 2;
+      padding-right: 250px;
+      color: white;
+    }
+
+    .konten img {
+      float: left;
+      margin-right: 10px;
+      width: 400px;
+      height: auto;
+    }
+    
+    .konten a {
+      color: white;
+      text-decoration: none;
+    }
+
+    footer {
+      background-color: slategray;
+      color: black;
+      text-align: center;
+      padding: 20px;
+    }
+    body {
+      background-color: dimgray;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="Logoontk.png" alt="Logo" />
+    <h1>NEWS.com</h1>
+  </header>
+
+  <nav>
+    <a href="trending.html">TRENDING</a>
+    <a href="olahraga.html">OLAHRAGA</a>
+    <a href="politik.html">POLITIK</a>
+    <a href="world.html">DUNIA</a>
+    <input type="text" placeholder="Search..." />
+  </nav>
+
+  <div class="main">
+    <div class="konten">
+      <p>
+        <h1>
+          <a href="Index.html">Home</a>
+          <span>></span>
+          <a href="trending.html">Politik</a>
+        </h1>
+        <hr>
+          <h3>
+             KPAI Puji Cara Eri Cahyadi Tangani Anak Nakal
+          </p>
+          </h3>
+          <p>
+            <small>
+            NEWS.COM   29 may 2024
+            </small>
+          </p>
+        <img src="Beritatrending3.jpeg" alt="kdm">
+        <p>
+          <small>
+            Sumber : Kompas.com
+          </small>
+        </p>
+        <p>
+          Pemerintah Kota (Pemkot) Surabaya membawa anak yang tertangkap akibat kenakalan ke sejumlah asrama. Lalu, mereka mendapatkan pendidikan akademik dan karakter. Komisi Perlindungan Anak Indonesia (KPAI) mengapresiasi program pembinaan bagi anak nakal dalam Rumah Ilmu Arek Suroboyo (RIAS).Inovasi ini menggantikan konsep barak militer dengan asrama.
+        </p>
+      <p>
+        </p>
+        <p>
+          Ketua KPAI, Ai Maryati Solihah, mengapresiasi program pendidikan terpadu tersebut karena lebih memanfaatkan pendekatan yang humanis saat memberikan pembinaan. Ai Maryati menyebutkan, program ini tidak hanya mengatasi masalah kedisiplinan anak secara sementara, tetapi juga mampu menyentuh dan menyelesaikan akar permasalahan yang lebih mendalam. “Program ini dapat menjadi role model untuk kota-kota lain, karena RIAS atau Rumah Ilmu Arek Suroboyo menjadi rumah yang sesungguhnya bagi anak-anak ini," kata Ai Maryati di Surabaya, Rabu (28/5/2025). Baca juga: Tak Lagi Kirim ke Barak Seperti Dedi Mulyadi, Eri Cahyadi Punya Cara Baru Tangani Anak yang Kembali Berulah "Sehingga penanaman kedisiplinan di sini mampu menjawab masalah hingga ke akarnya,” ujarnya. Ai Maryati mengungkapkan, sempat mendatangi salah satu asrama di Jalan Kalijudan Indah, Kecamatan Mulyorejo. Dia merasa sudah ada dampak positif dari program itu. “Saya melihat banyak ruang keterpaduan yang memang ramah anak. Hal ini terwujud atas peran pemerintah dan swasta yang turut mendorong supaya anak memiliki karakteristik pengembangan diri," katanya.
+       </p>
+     <p>
+ "Kami mengharapkan tidak terjadi pelanggaran hak anak ini, tetapi potensi mengarah ke situ ada, tadi hilangnya referensi asesmen yang jelas (dari psikolog)," ujar Ai Maryati beberapa waktu lalu.
+      </p>
+    </div>
+    <div class="sidebar">
+      <p>
+        <ul>
+         <li>
+           <a href="#" class="logo">
+             <span class="icon"><img src="Buttonicon.png"></span>
+             <span class="text">Sidebar</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="Index.html">
+             <span class="icon"><img src="Homeicon.png"></span>
+             <span class="text">Home</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="Trending.html">
+             <span class="icon"><img src="Trendingicon.png"></span>
+             <span class="text">Trending</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="olahraga.html">
+             <span class="icon"><img src="Sporticon.png"></span>
+             <span class="text">Olahraga</span>
+           </a>
+          </li>
+          <hr>
+           <li>
+           <a href="politik.html">
+             <span class="icon"><img src="Politikicon.png"></span>
+             <span class="text">politik</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="world.html">
+             <span class="icon"><img src="Worldicon.png"></span>
+             <span class="text">Dunia</span>
+           </a>
+         </li>
+         <hr>
+        </ul>
+      </p>
+    </div>
+  </div>
+
+  <footer>
+    <p>©2025 PT NewsHot.com Cyber Media</p>
+    <p>01—05—2025</p>
+    <b>
+      <marquee>
+        Selamat hari raya idul adha
+      </marquee>
+    </b>
+  </footer>
+
+</body>
+</html>

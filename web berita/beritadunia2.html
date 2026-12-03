@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>News.com</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background-color: slategray;
+      color: RED;
+      padding:20px;
+      display: flex;
+      align-items: center;
+    }
+
+    header img {
+      height: 50px;
+      margin-right: 20px;
+    }
+
+    nav {
+      background-color: black;
+      padding: 5px;
+      text-align: left;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: white;
+    }
+
+    nav input {
+      padding: 5px;
+    }
+
+   .sidebar {
+        position: fixed;
+        top: 0;
+        right: 0;
+        height: 900px;
+        width: 250px;
+        z-index: 1;
+        background: slategray;
+        overflow-x: hidden;
+        padding-top: 10px;
+        transition: 0.6s ease;
+        box-shadow: 0 0 10px rgba(0,0,0,0,5);
+    }
+    
+    .sidebar ul li {
+      list-style: none;
+      margin: 5px 0;
+    }
+    
+    .sidebar ul li:hover{
+      background: dimgray;
+      transition: 0.6px;
+    }
+    
+    .sidebar ul li a {
+      position: relative;
+      display: flex;
+      white-space: nowrap;
+      text-decoration: none;
+      color: Black;
+    }
+    
+    .sidebar ul li .logo {
+      margin-bottom: 80px;
+    }
+    
+    .sidebar ul li .logo .text{
+      font-size: 18px;
+      font-weight: 600px;
+    }
+    
+    .sidebar ul li a .icon {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      min-width: 75px;
+      height: 60px;
+      font-size: 22px;
+    }
+    
+    .sidebar ul li a .text {
+      position: relative;
+      display: flex;
+      align-items: center;
+      height: 60px;
+      font-size: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      font-weight: 500;
+    }
+    
+    .main {
+      flex: 1;
+      display: flex;
+      padding: 20px;
+    }
+
+    .konten {
+      flex: 2;
+      padding-right: 250px;
+      color: white;
+    }
+
+    .konten img {
+      float: left;
+      margin-right: 10px;
+      width: 400px;
+      height: auto;
+    }
+    
+    .konten a{
+      color: white;
+      text-decoration: none;
+    }
+
+    footer {
+      background-color: slategray;
+      color: black;
+      text-align: center;
+      padding: 20px;
+    }
+    body {
+      background-color: dimgray;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="Logoontk.png" alt="Logo" />
+    <h1>NEWS.com</h1>
+  </header>
+
+  <nav>
+    <a href="trending.html">TRENDING</a>
+    <a href="olahraga.html">OLAHRAGA</a>
+    <a href="politik.html">POLITIK</a>
+    <a href="world.html">DUNIA</a>
+    <input type="text" placeholder="Search..." />
+  </nav>
+
+  <div class="main">
+    <div class="konten">
+      <p>
+        <h1>
+          <a href="Index.html">Home</a>
+          <span>></span>
+          <a href="world.html">Dunia</a>
+        </h1>
+        <hr>
+          <h3>
+        Gletser Pegunungan Alpen Runtuh Dahsyat, Satu Desa Terkubur Jutaan Meter Kubik Es dalam Sekejap
+          </p>
+          </h3>
+          <p>
+            <small>
+            NEWS.COM   29 may 2024
+            </small>
+          </p>
+        <img src="beritadunia1.webp" alt="">
+        <p>
+          <small>
+            Sumber : Kompas.com
+          </small>
+        </p>
+        <p>
+          di Pegunungan Alpen, Swiss, runtuh dahsyat. Akibat bencana ini, Desa Blatten terkubur di bawah jutaan meter kubik es, batu, dan lumpur. Video gletser yang runtuh menjadi viral saat bencana alam itu terjadi pada hari Rabu, memperlihatkan rumah-rumah dan bangunan tenggelam diikuti oleh suara gemuruh yang menghantui. Awan besar juga terbentuk yang menutupi sebagian gunung saat batu dan puing bergemuruh menuruni lembah. Polisi daerah setempat mengatakan seorang pria berusia 64 tahun dilaporkan hilang, dan operasi pencarian dan penyelamatan masih berlangsung. 
+        </p>
+      <p>
+        Desa Blatten telah dievakuasi awal pekan ini, dengan sekitar 300 orang dan semua ternak, di bawa keluar desa demi keselamatan. Sekarang, citra satelit sebelum dan sesudah bencana yang mengejutkan telah dirilis oleh Maxar Technologies. Gambar itu mengungkapkan tingkat kerusakan sebenarnya saat desa yang dulunya indah itu terhapus dalam sekejap.
+      </p>
+    </div>
+    <div class="sidebar">
+      <p>
+        <ul>
+         <li>
+           <a href="#" class="logo">
+             <span class="icon"><img src="Buttonicon.png"></span>
+             <span class="text">Sidebar</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="Index.html">
+             <span class="icon"><img src="Homeicon.png"></span>
+             <span class="text">Home</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="Trending.html">
+             <span class="icon"><img src="Trendingicon.png"></span>
+             <span class="text">Trending</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="olahraga.html">
+             <span class="icon"><img src="Sporticon.png"></span>
+             <span class="text">Olahraga</span>
+           </a>
+          </li>
+          <hr>
+           <li>
+           <a href="politik.html">
+             <span class="icon"><img src="Politikicon.png"></span>
+             <span class="text">politik</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="world.html">
+             <span class="icon"><img src="Worldicon.png"></span>
+             <span class="text">Dunia</span>
+           </a>
+         </li>
+         <hr>
+        </ul>
+      </p>
+    </div>
+  </div>
+
+  <footer>
+    <p>©2025 PT NewsHot.com Cyber Media</p>
+    <p>01—05—2025</p>
+    <b>
+      <marquee>
+        Selamat hari raya idul adha
+      </marquee>
+    </b.l>
+  </footer>
+
+</body>
+</html>

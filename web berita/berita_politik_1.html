@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>News.com</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background-color: slategray;
+      color: RED;
+      padding:20px;
+      display: flex;
+      align-items: center;
+    }
+
+    header img {
+      height: 50px;
+      margin-right: 20px;
+    }
+
+    nav {
+      background-color: black;
+      padding: 20px;
+      text-align: left;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: white;
+    }
+
+    nav input {
+      padding: 5px;
+    }
+
+    .sidebar {
+        position: fixed;
+        top: 0;
+        right: 0;
+        height: 900px;
+        width: 250px;
+        z-index: 1;
+        background: slategray;
+        overflow-x: hidden;
+        padding-top: 10px;
+        transition: 0.6s ease;
+        box-shadow: 0 0 10px rgba(0,0,0,0,5);
+    }
+    
+    .sidebar ul li {
+      list-style: none;
+      margin: 5px 0;
+    }
+    
+    .sidebar ul li :hover{
+      background: dimgray;
+      transition: 0.6px ease;
+    }
+    
+    .sidebar ul li a {
+      position: relative;
+      display: flex;
+      white-space: nowrap;
+      text-decoration: none;
+      color: black;
+    }
+    
+    .sidebar ul li .logo {
+      margin-bottom: 80px;
+    }
+    
+    .sidebar ul li .logo .text{
+      font-size: 18px;
+      font-weight: 600px;
+    }
+    
+    .sidebar ul li a .icon {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      min-width: 100px;
+      height: 60px;
+      font-size: 22px;
+    }
+    
+    .sidebar ul li a .text {
+      position: relative;
+      display: flex;
+      align-items: center;
+      height: 60px;
+      font-size: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      font-weight: 500;
+    }
+    
+    .sidebar input {
+      color: black;
+    }
+   
+    .main {
+      flex: 1;
+      display: flex;
+      padding: 20px;
+    }
+
+    .konten {
+      flex: 2;
+      padding-right: 250px;
+      color: white;
+    }
+    
+    .konten a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .konten img {
+      float: left;
+      margin-right: 10px;
+      width: 400px;
+      height: auto;
+    }
+
+    footer {
+      background-color: slategray;
+      color: black;
+      text-align: center;
+      padding: 20px;
+    }
+    
+    body{
+      background-color: dimgray;
+    }
+  </style>
+</head>
+<body>
+   
+  <header>
+    <img src="Logoontk.png" alt="Logo" />
+    <h1>NEWS.com</h1>
+  </header>
+
+  <nav>
+    <a href="trending.html">TRENDING</a>
+    <a href="olahraga.html">OLAHRAGA</a>
+    <a href="politik.html">POLITIK</a>
+    <a href="world.html">DUNIA</a>
+    <input type="text" placeholder="cari.."/>
+  </nav>
+  <div class="main">
+    <div class="konten">
+      <p>
+        <h1>
+          Politik
+        </h1>
+        <hr>
+        <img src="beritapolitik1.jpg" alt="">
+        <b>
+          <a href="Berita_politik_1.html">100 Hari Pramono-Rano, PSI Jakarta Apresiasi Program Transportasi Gratis
+          </a>
+          </p>
+        </b>
+        <p>
+          Ketua Fraksi Partai Solidaritas Indonesia (PSI) DPRD Jakarta, William Aditya Sarana, mengapresiasi capaian 100 hari kepemimpinan Gubernur dan Wakil Gubernur Jakarta, Pramono Anung dan Rano Karno. Salah satu program yang dinilai berhasil dan berdampak positif bagi warga adalah kebijakan transportasi gratis untuk 15 golongan masyarakat. “Kami harus mengapresiasi program-program Mas Pram. Salah satunya adalah layanan transportasi gratis bagi 15 golongan,” ujar William dalam keterangannya, Jumat (30/5/2025). Penjelasan Polisi Mengapa Macet Parah di Jakarta, Kemarin Meski begitu, William menilai masih ada sejumlah program yang perlu dievaluasi, salah satunya penyelenggaraan job fair atau pameran pekerjaan. Mengacu pada survei Indikator Politik Indonesia terbaru, kata William, masih banyak warga yang belum mengetahui program tersebut.
+        </p>
+        <p>
+          “Salah satunya adalah job fair. Ternyata masih ada sekitar 47 persen warga Jakarta yang belum mengetahui keberadaannya,” kata dia. Menurut William, Pemprov Jakarta perlu memperkuat sosialisasi dan evaluasi agar program penyerapan tenaga kerja ini benar-benar bisa menurunkan angka pengangguran di Ibu Kota. Ia juga mendorong Pramono terus berdialog dengan masyarakat dan pemangku kepentingan guna meningkatkan efektivitas program-programnya. “Harapannya, pelaksanaan kebijakan-kebijakan Mas Pram bisa lebih tepat sasaran dan mampu menyelesaikan persoalan di Jakarta,” tutup William.
+        </p>
+    </div>
+    <div class="sidebar">
+        <ul>
+         <li>
+           <a href="#" class="logo">
+             <span class="icon"><img src="Buttonicon.png"></span>
+             <span class="text">Sidebar</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="Index.html">
+             <span class="icon"><img src="Homeicon.png"></span>
+             <span class="text">Home</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="Trending.html">
+             <span class="icon"><img src="Trendingicon.png"></span>
+             <span class="text">Trending</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="olahraga.html">
+             <span class="icon"><img src="Sporticon.png"></span>
+             <span class="text">Olahraga</span>
+           </a>
+          </li>
+          <hr>
+           <li>
+           <a href="politik.html">
+             <span class="icon"><img src="Politikicon.png"></span>
+             <span class="text">politik</span>
+           </a>
+         </li>
+         <hr>
+         <li>
+           <a href="world.html">
+             <span class="icon"><img src="Worldicon.png"></span>
+             <span class="text">Dunia</span>
+           </a>
+         </li>
+         <hr>
+        </ul>
+    </div>
+  </div>
+
+  <footer>
+    <p>©2025 PT NewsHot.com Cyber Media</p>
+    <p>01—05—2025</p>
+    <b>
+      <marquee>
+        Selamat hari raya idul adha
+      </marquee>
+    </b>
+  </footer>
+
+</body>
+</html>
